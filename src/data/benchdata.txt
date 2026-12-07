@@ -1,0 +1,598 @@
+@georgia
+18|Bryson Beaver|QB|FR|6'3"|205|4|91|
+25|Jake Bobo|QB|SO|6'0"|200|||
+17|Colter Ginn|QB|JR|6'3"|205|3|84|
+19|Hezekiah Millender|QB|SO|6'3"|205|3|86|pa=1 1 17 0 0 242.8;ru=3 27 9.0 0 13
+26|Micah Bell|RB|SR|5'10"|185|4|92|ru=2 -1 -0.5 0 1
+22|Dante Dowdell|RB|SR|6'2"|225|4|93|
+3|Nate Frazier|RB|JR|5'10"|205|4|96|ru=103 578 5.6 11 48;re=6 46 7.7 0 15
+27|Jae Lamar|RB|FR|5'11"|205|4|91|ru=14 98 7.0 2 25
+30|Nick Peal|RB|FR|5'10"|199|3|86|ru=25 117 4.7 1 18;re=2 16 8.0 1 16
+31|Wade Penn|RB|JR|5'10"|200|||
+28|Walter Blanchard|WR|SR|6'1"|195|||
+46|Danny Curran|WR|SR|6'1"|190|||
+84|Dallas Dickerson|WR|FR|6'0"|185|3|89|re=1 17 17.0 0 17
+37|Benjamin McElreath|WR|SO|5'11"|175|||
+85|Ryan Mosley|WR|FR|6'2"|205|4|90|re=3 26 8.7 0 21
+8|Landon Roldan|WR|SO|6'0"|185|4|91|ru=4 27 6.8 1 9;re=6 97 16.2 1 55
+86|Tre Shields|WR|FR|6'1"|189|3|87|
+36|Jackson St. Clair|WR|SO|5'9"|165|||
+83|Brody Tolbert|WR|SO|6'1"|180|||
+13|Tyler J. Williams|WR|SO|6'2"|205|3|89|re=4 50 12.5 0 27
+88|Brayden Fogle|TE|FR|6'4"|250|4|90|
+82|Colton Heinrich|TE|JR|6'4"|235|3|86|
+87|Lincoln Keyes|TE|FR|6'6"|250|4|95|
+41|David Lalaian|TE|SR|6'2"|225|||
+80|Kaiden Prothro|TE|FR|6'6"|230|4|97|re=2 22 11.0 1 16
+23|Jaden Reddell|TE|JR|6'4"|240|4|95|ru=5 56 11.2 1 29;re=16 308 19.3 1 66;d=2 2 0 0 0 0
+74|Drew Bobo|OL|SR|6'5"|305|3|86|
+69|Graham Houston|OL|FR|6'4"|315|3|89|
+53|Zach Lewis|OL|FR|6'4"|290|3|88|
+78|Tate Nelms|OL|JR|6'3"|285|||
+75|Mason Short|OL|SO|6'6"|310|3|88|
+65|Dennis Uzochukwu|OL|SO|6'5"|300|4|90|
+67|Clinton Barlow|DL|SR|6'4"|315|||d=1 1 0 0 0 0
+92|Preston Carey|DL|FR|6'4"|300|3|88|d=1 1 0 1 0 0
+56|Nasir Johnson|DL|JR|6'5"|340|4|96|d=1 1 0 0 0 0
+38|Anthony Lonon Jr.|DL|FR|6'2"|275|3|89|d=4 2 2.5 0 0 0
+55|London Seymour|DL|SO|6'4"|305|3|86|d=1 1 0 0 0 0
+29|Isaiah Gibson|DE|SO|6'4"|255|5|98|d=1 1 0 0 0 0
+91|Justin Greene|DE|JR|6'4"|275|4|91|d=3 2 0 0 0 0
+42|Nick Abrams II|LB|FR|6'2"|225|4|90|d=6 6 0 0 0 1
+46|Eli Barrow|LB|JR|5'10"|220|||
+48|Duncan Carpenter|LB|SO|6'3"|225|||d=1 1 0 0 0 0
+11|Darren Ikinnagbon|LB|SO|6'5"|255|4|97|d=4 4 0 0 0 0
+13|AJ Kruah|LB|SO|6'1"|225|4|91|d=12 10 0 0 0 1
+85|Chase Linton|LB|SO|6'4"|230|4|97|d=3 1 0 0 0 0
+35|Elijah Littlejohn|LB|FR|6'2"|225|4|90|d=4 4 1 0 0 0
+17|Amaris Williams|LB|JR|6'3"|255|5|98|
+16|Maurice Hayes|CB|JR|6'0"|180|3|83|
+6|Justice Fitzpatrick|DB|FR|6'1"|195|4|92|
+31|Kyron Jones|DB|SR|6'0"|205|3|88|d=5 4 0 0 0 0
+32|Jaylan Morgan|DB|SO|6'0"|195|4|90|d=2 2 0 0 0 0
+28|Jordan Smith|DB|FR|6'2"|200|4|94|d=1 1 0 2 0 0
+36|Daniel Okonkwo|S|FR|6'0"|205|3|87|
+94|Henry Bates|PK|SR|5'11"|190|||
+98|Connor Ferguson|PK|SO|5'9"|155|||
+93|Carter Horton|P|SR|6'5"|215|||
+@utah
+9|Kane Archer|QB|FR|6'1"|200|3|85|
+13|Michael Johnson|QB|FR|6'0"|175|3|87|
+25|Steve Chavez-Soto|RB|SO|6'0"|205|3|81|ru=17 72 4.2 1 15;re=2 5 2.5 0 7
+20|Mateaki Helu|RB|SO|6'1"|224|3|87|ru=15 64 4.3 0 14;d=3 1 0 0 0 0
+28|Anthony Hernandez|RB|JR|5'10"|192|||
+84|Jojo Ward|RB|FR|6'2"|225|||
+82|Max Ausmus|WR|SO|6'1"|185|||
+80|Bryson Baker|WR|SO|6'1"|185|3|88|
+30|Matt Clark|WR|JR|5'11"|181|||
+39|Junior Coughlin|WR|SO|6'0"|176|3|84|
+6|Daidren Zipperer|WR|SR|6'0"|175|3|84|
+81|Bear Fisher|TE|FR|6'5"|240|3|85|
+33|Kana'i Lopes|TE|JR|6'3"|228|3|85|
+46|Teague Matthews|TE|FR|6'6"|240|||
+86|Will Monney|TE|JR|6'4"|230|3|83|re=2 28 14.0 0 28
+44|Sione Motuapuaka|TE|SO|5'11"|276|3|84|d=3 1 1 0 0 0
+85|Broderick Redden|TE|SO|6'4"|233|||
+54|Milz Asiata|OL|FR|6'5"|331|3|85|
+70|Mataalii Benjamin|OL|FR|6'7"|340|4|92|
+63|Devin Entsminger|OL|FR|6'4"|300|||
+66|Will Fry|OL|FR|6'4"|315|||
+61|Cyrus Nielsen|OL|FR|6'5"|315|||
+55|Kelvin Obot|OL|FR|6'5"|295|4|97|d=1 1 0 0 0 0
+71|Rowdy Pearce|OL|FR|6'3"|295|3|86|
+46|Mauka Bernard|DE|FR|6'4"|215|||
+47|Jared Fredrick|DE|FR|6'3"|220|||
+92|Nicholas Igwe|DE|SO|6'4"|255|3|86|
+58|Fa Siale|DE|FR|6'3"|265|3|88|
+96|Dilan Battle|DT|SO|6'2"|320|3|88|
+57|Stanley Raass|DT|FR|6'0"|290|3|84|
+52|Jed Judkins|LB|FR|6'2"|215|||
+43|Grady Mareko|LB|JR|6'1"|231|||
+41|LaGary Mitchell|LB|FR|6'2"|212|3|87|
+35|Preston Pitts|LB|FR|6'4"|225|3|88|
+29|Major Hinchen|CB|FR|6'2"|175|3|86|
+27|Brandon Holmes|CB|SO|6'1"|180|3|86|
+20|King Long|CB|FR|5'9"|180|||
+12|Davis Andrews|S|FR|6'3"|200|3|89|d=3 0 0 0 0 0
+28|Luke Bryant|S|FR|6'2"|200|3|84|d=1 1 0 0 0 0
+31|Jack Evans|S|SO|6'0"|192|||
+38|Tommy Nelson|S|SO|6'3"|193|||
+34|Ashton Olevao|S|SO|6'0"|200|2|79|
+32|Josh Sovereign|S|SO|5'11"|198|||
+14|Cole Standage|S|SO|6'2"|200|||
+@notre-dame
+12|Blake Hebert|QB|SO|6'2"|216|3|89|
+26|Javian Osborne|RB|FR|5'9"|200|4|92|ru=12 35 2.9 1 13
+37|Kurt Smith|RB|SO|5'9"|187|||
+46|Matt Williams|RB|SR|5'9"|195|||
+21|Kedren Young|RB|JR|5'11"|234|4|94|ru=22 97 4.4 0 19;re=2 19 9.5 0 11
+16|Dylan Faison|WR|FR|6'2"|175|3|88|
+18|Kaydon Finley|WR|FR|6'1"|205|4|91|
+11|Devin Fitzgerald|WR|FR|6'2"|208|4|92|re=3 32 10.7 0 20
+0|Quincy Porter|WR|SO|6'4"|215|5|98|
+15|Brayden Robinson|WR|FR|5'7"|168|4|90|ru=1 11 11.0 0 11
+19|Logan Saldate|WR|JR|5'11"|185|4|90|re=3 36 12.0 0 21
+31|Xavier Southall|WR|JR|6'0"|180|||
+84|Preston Fryzel|TE|FR|6'4"|232|3|88|
+42|Henry Garrity|TE|SR|6'4"|230|3|83|
+24|Ian Premer|TE|FR|6'6"|245|5|98|ru=1 52 52.0 0 52;re=3 26 8.7 0 14
+89|Austin Ratigan|TE|FR|6'4"|223|||
+7|Ty Washington|TE|SR|6'4"|253|3|87|re=4 20 5.0 0 6
+60|Max Anderson|OL|JR|6'3"|303|||
+74|Will Black|OL|SO|6'7"|316|4|97|
+50|Sullivan Garvin|OL|FR|6'5"|315|3|88|
+52|Devan Houstan|OL|SR|6'4"|310|4|92|
+77|Peter Jones|OL|JR|6'5"|315|3|88|
+66|Tyler Merrill|OL|FR|6'6"|335|4|91|
+51|Ben Nichols|OL|FR|6'5"|328|4|94|
+67|Gregory Patrick|OL|FR|6'6"|300|4|91|
+55|Chris Terek|OL|SR|6'5"|321|3|88|
+68|Charlie Thom|OL|FR|6'7"|295|4|92|
+61|Robbie Wollan|OL|JR|6'4"|300|||
+6|Christopher Burgess Jr.|DL|SO|6'4"|295|4|96|
+60|Davion Dixon|DL|SO|6'2"|316|3|86|
+14|Ebenezer Ewetade|DL|FR|6'4"|245|4|93|d=2 2 0 0 0 0
+90|Elijah Golden|DL|FR|6'4"|290|4|92|
+55|Tiki Hola|DL|FR|6'3"|305|3|88|
+40|Dominik Hulak|DL|SO|6'3"|260|3|89|
+47|Jason Onye|DL|SR|6'5"|295|3|87|d=8 4 0 0 0 0
+94|Joe Reiff|DL|SO|6'5"|264|3|88|
+91|Gordy Sulfsted|DL|SO|6'5"|280|3|88|d=2 1 0.5 0 0 0
+34|Drayk Bowen|LB|SR|6'2"|234|4|92|d=45 24 0 2 0 0
+23|Ja'Kobe Clapper|LB|FR|6'1"|230|3|89|d=5 3 0 0 0 0
+58|Thomas Davis Jr.|LB|FR|6'2"|228|4|90|d=1 0 0 0 0 0
+43|Kahanu Kia|LB|SR|6'2"|228|3|86|d=1 0 0 0 0 1
+38|Tommy Powlus|LB|JR|6'1"|215|||
+35|Teddy Rezac|LB|JR|6'3"|226|3|88|d=8 5 0 0 0 0
+21|Khary Adams|CB|FR|6'1"|187|4|97|
+2|DJ McKinney|CB|SR|6'1"|190|3|86|d=9 6 0 2 1 0
+32|Nick Reddish|CB|FR|5'10"|195|3|88|
+26|Chaz Smith|CB|FR|6'1"|180|4|91|
+30|Michael Giovacco|DB|SR|5'11"|180|||
+25|Brandon Logan|S|SO|5'11"|202|3|87|d=3 2 0 0 0 0
+48|Chase Young|S|SO|6'2"|199|||
+@wake-forest
+13|Billy Johnson|QB|JR|5'10"|185|2|77|
+17|Grant Lawless|QB|FR|6'3"|205|4|90|pa=2 2 25 0 0 205.0;ru=1 4 4.0 0 4
+4|Ty Clark III|RB|JR|6'0"|205|3|86|pa=1 1 25 0 0 310.0;ru=115 591 5.1 11 57;re=3 25 8.3 0 13
+1|KD Daniels|RB|SO|5'11"|205|4|93|ru=18 55 3.1 0 7;d=1 1 0 0 0 0
+27|Ryan Henley|RB|SO|5'9"|200|||ru=6 29 4.8 1 8
+24|Sawyer Seidl|RB|JR|5'9"|175|||
+83|Kobe Adeleke-Hokes|WR|FR|5'11"|185|3|86|
+11|Ny Carr|WR|SO|5'10"|190|4|95|
+23|Zeek Jackson|WR|JR|5'7"|160|||d=4 3 0 0 0 0
+28|Hugh O'Brien|WR|FR|5'11"|195|||re=1 6 6.0 0 6
+20|Elijah Otieno|WR|FR|5'9"|165|3|83|
+25|Eli Potts|WR|JR|5'11"|190|||
+9|Chase Tyler|WR|SO|6'3"|195|3|89|
+80|Braxton Winston III|WR|FR|6'0"|190|3|85|
+48|Matthew Lusardi|TE|SR|6'1"|250|||re=1 1 1.0 1 1
+81|Landon Morris|TE|SR|6'5"|240|3|83|re=1 13 13.0 0 13
+89|Brady Shust|TE|FR|6'6"|255|3|86|
+86|Max Tillfeldt Retsler|TE|FR|6'7"|250|3|84|
+87|Charlie Wingfield|TE|FR|6'4"|250|3|87|
+68|Luke Beemer|OL|SO|6'3"|310|||
+56|Ethan Calloway|OL|SO|6'7"|315|3|89|
+69|Dalton DeBoer|OL|FR|6'5"|370|3|86|
+77|Dylan Durbin|OL|FR|6'6"|275|3|87|
+79|Langston Hogg|OL|FR|6'1"|285|3|84|
+50|Ja'Marion Kennedy|OL|JR|6'2"|325|3|83|d=1 1 0 0 0 0
+51|Devin McRae|OL|JR|6'3"|300|3|85|
+60|Will Saba|OL|FR|6'4"|320|3|84|
+48|Ryan Harrington|DL|FR|6'4"|230|3|86|
+98|Christian Harris|DL|FR|6'0"|320|3|85|d=1 0 0 0 0 0
+93|Cade Holles|DL|FR|6'6"|240|3|86|d=4 1 0 1 0 0
+96|Cooper Long|DL|FR|6'4"|300|3|85|
+90|Sydir Mitchell|DL|JR|6'5"|370|3|89|d=2 0 0 0 0 0
+92|Sefa Sackey|DL|FR|6'5"|215|3|88|
+95|Brandon Smiley|DL|SR|6'2"|310|||d=4 0 0 0 0 0
+30|Jerron Blackwell|LB|FR|6'0"|215|3|85|d=4 1 0 0 0 0
+32|Joel Lowenberg|LB|FR|6'0"|220|3|85|d=2 2 0 0 0 0
+12|Tylan McNichols|LB|JR|6'1"|225|3|85|
+42|Isaac Nelson|LB|FR|6'2"|220|3|87|d=1 1 0 0 0 0
+44|Monroe Partin|LB|FR|6'3"|230|3|89|d=17 6 0 0 0 0
+34|Micheal Ahoua|DB|FR|6'4"|200|3|89|d=2 1 0 0 0 0
+36|Seth Carethers|DB|FR|5'11"|180|3|84|
+3|Bernard Causey|DB|SO|5'11"|175|3|88|
+15|Devin Cook|DB|SO|5'11"|175|3|85|d=1 1 0 0 0 0
+6|Rushaun Tongue|DB|SO|6'1"|200|3|86|d=41 28 0 4 1 0
+41|Kalil Townes|DB|FR|5'9"|210|||
+37|Trey Warren III|DB|FR|5'10"|180|3|86|
+49|Eric Williams|DB|JR|5'11"|195|||
+@texas
+25|Luke Dunham|QB|SO|6'3"|182|||
+9|KJ Lacey|QB|SO|6'0"|188|||pa=11 12 108 0 0 167.3;ru=2 3 1.5 0 6
+19|MJ Morris|QB|SR|6'1"|201|3|88|
+33|Carson Berger|RB|JR|5'11"|200|||
+31|James Simon|RB|SO|5'11"|208|4|92|ru=11 48 4.4 1 11
+2|Hollywood Smothers|RB|SR|5'11"|193|3|88|ru=69 283 4.1 2 45;re=10 79 7.9 1 16
+28|Jett Walker|RB|FR|6'1"|224|3|86|
+35|Rett Andersen|WR|SR|5'11"|193|||d=1 1 0 0 0 0
+89|Ty Boatright|WR|SR|6'0"|180|||
+13|Kohen Brown|WR|FR|6'0"|202|4|90|d=2 1 0 0 0 0
+39|Evan Enderlin|WR|FR|6'2"|185|||
+86|Hudson Powell|WR|JR|6'6"|198|||
+82|Ridge Barker|TE|JR|6'4"|239|3|85|
+48|Bryce Chambers|TE|SR|6'1"|219|||
+88|Charlie Jilek|TE|FR|6'5"|238|3|86|
+87|Will Randle|TE|SR|6'4"|249|3|85|
+81|Nick Townsend|TE|SO|6'3"|250|4|96|re=6 31 5.2 0 9;d=1 1 0 0 0 0
+74|Trevor Goosby|OL|SR|6'7"|325|3|88|
+69|Brooks Kieschnick Jr.|OL|SR|6'3"|268|||
+68|Paris Patterson|OL|SR|6'5"|354|3|89|
+72|Nicolas Robertson|OL|FR|6'3"|349|3|88|
+70|Kaden Scherer|OL|FR|6'6"|291|3|86|
+64|Robert Sweeney|OL|SR|6'5"|297|||
+51|John Turntine III|OL|FR|6'4"|295|4|93|
+55|Elijah Ali|DL|FR|6'4"|306|3|85|
+53|Isaiah Coleman|DL|SO|6'1"|299|||
+52|James Johnson|DL|FR|6'3"|279|4|93|
+93|Hero Kanu|DL|SR|6'5"|309|4|94|d=26 9 0.5 1 0 0
+46|Smith Orogbo|EDGE|SO|6'4"|238|4|93|
+80|Brinley Tita|EDGE|FR|6'2"|252|3|84|
+96|Zion Williams|DL|SO|6'4"|370|3|88|d=4 2 0 0 0 0
+16|Tyler Atkinson|LB|FR|6'1"|219|4|97|d=1 0 0 0 0 0
+44|Markus Boswell|LB|SO|6'1"|228|||
+43|Eric Garza|LB|JR|5'11"|212|||
+32|Brady Sarkisian|LB|SR|6'1"|225|3|80|
+6|Kobe Black|DB|JR|6'2"|202|4|96|d=21 9 0 1 0 0
+35|McCoy Bruce|DB|JR|5'10"|184|||
+48|Jackson Duffey|DB|JR|5'11"|180|||
+13|Zelus Hicks|DB|SO|6'2"|183|4|90|
+21|Hayward Howard Jr.|DB|FR|6'2"|182|4|91|d=1 0 0 0 0 0
+36|Nick Hudson|DB|SR|5'10"|179|||
+23|Jordon Johnson-Rubell|DB|JR|5'10"|212|3|88|d=1 1 0 0 0 0
+27|Wardell Mack|DB|JR|6'0"|183|4|91|
+31|Yaheim Riley|DB|FR|5'11"|187|3|86|
+41|Ziky Umeozulu|DB|JR|6'3"|208|||
+46|Spencer Barnett|PK|JR|6'0"|215|||
+@tennessee
+13|Mason Phillips|QB|FR|6'1"|188|||
+24|Hunter Barnes|RB|SR|6'0"|200|||ru=16 88 5.5 1 38
+17|Daune Morris|RB|SO|5'10"|200|3|89|ru=66 434 6.6 3 66;re=6 35 5.8 0 12
+34|Will Rajecki|RB|FR|5'11"|208|3|86|
+38|Brayden Carroll|WR|FR|6'1"|188|3|84|
+30|Jacolby Cooper|WR|FR|6'0"|170|3|86|
+31|Lane Cope|WR|FR|5'9"|180|||
+9|Joakim Dodson|WR|FR|6'0"|197|3|89|
+88|Deon Hardin|WR|SR|6'0"|189|||re=1 11 11.0 0 11
+29|Jack-Henry Jakobik|WR|JR|6'4"|198|||
+4|Mike Matthews|WR|JR|6'1"|198|4|97|ru=4 12 3.0 1 10;re=39 608 15.6 4 57
+35|Ben Petermann|WR|FR|6'3"|208|||
+36|Nathan Roberts|WR|JR|6'4"|209|||re=2 16 8.0 0 11
+26|Doren Sacha|WR|JR|6'1"|180|||
+85|Luke Thompson|WR|FR|6'1"|193|3|88|
+0|Ethan Davis|TE|JR|6'5"|247|4|94|re=3 43 14.3 2 25
+80|Cole Harrison|TE|SO|6'5"|239|3|88|
+44|Drake Martinez|TE|SR|6'3"|245|3|82|
+78|Gage Ginther|OL|SO|6'5"|310|3|87|
+65|Michael Kostantonov|OL|SO|6'4"|322|||
+75|Wendell Moe Jr.|OL|SR|6'2"|330|3|84|
+58|Nic Moore|OL|FR|6'3"|313|4|92|
+59|Charlie Powell III|OL|FR|6'3"|314|||
+60|Thomas Storm|OL|FR|6'4"|281|3|83|
+59|Dereon Albert|DL|FR|6'1"|309|4|91|d=2 0 0 0 0 0
+55|Mike Bethea II|DL|SR|6'1"|221|||d=1 0 0 0 0 0
+95|Breeze Carter|DL|FR|6'3"|255|4|91|
+85|CJ Edwards|DL|FR|6'3"|230|3|89|
+37|Kedric Golston II|DL|FR|6'3"|243|3|89|d=2 1 0 0 0 0
+36|Carter Gooden|DL|FR|6'4"|267|4|96|d=1 0 0 0 0 0
+56|Zach Groves|DL|FR|6'4"|250|4|92|
+99|Charles House III|DL|FR|6'3"|290|3|89|
+39|Darryl Rivers|DL|FR|6'5"|287|3|89|d=1 1 0 0 0 0
+87|Nuk Simmons|DL|FR|6'3"|300|3|86|
+18|Tyree Weathersby|DL|JR|6'5"|268|3|89|d=20 11 7 1 0 0
+12|Jaedon Harmon|LB|SO|6'0"|225|4|90|
+50|Ryan Scott|LB|SO|6'1"|220|||d=5 3 0 0 0 0
+57|Grier Short|LB|SO|6'1"|222|||
+51|TJ White|LB|FR|6'2"|237|4|97|d=6 2 0 0 0 0
+34|Zay Anderson|DB|FR|6'0"|175|4|91|
+38|Jowell Combay|DB|FR|6'1"|200|3|89|
+15|Edrees Farooq|DB|JR|6'0"|202|3|88|
+24|Dylan Lewis|DB|SO|6'0"|197|3|88|d=6 2 0 0 0 0
+43|Jackson Mathews|DB|SO|6'0"|196|3|80|
+8|Jadais Richard|DB|SR|6'1"|202|4|91|
+30|Javonte Smith|DB|FR|6'0"|183|3|89|
+@miami
+15|Judd Anderson|QB|SO|6'7"|230|3|87|
+18|Joe Borchers|QB|JR|6'3"|230|||
+18|Vinny Gonzalez|QB|FR|6'2"|200|||
+6|CharMar Brown|RB|JR|5'11"|220|3|82|ru=13 97 7.5 1 32;re=2 12 6.0 0 6
+20|Terrell Walden II|RB|SR|5'9"|180|||ru=7 25 3.6 0 10
+25|Chris Wheatley-Humphrey|RB|SO|6'0"|200|3|86|ru=15 116 7.7 1 35;re=1 7 7.0 0 7
+35|Jack Whitehouse|RB|SO|5'10"|195|||ru=5 57 11.4 0 17
+41|Armaun Brady|WR|SR|5'9"|167|||
+40|Brennan Burton|WR|SO|6'0"|205|||re=1 5 5.0 0 5
+37|Brenden Cook|WR|JR|6'1"|170|||
+38|Micheleau Frederique|WR|FR|6'1"|175|||
+22|Kolby Luna|WR|JR|6'2"|215|2|78|
+81|Riply Luna|WR|JR|6'2"|215|2|77|
+3|Joshua Moore|WR|SO|6'4"|215|4|92|re=7 107 15.3 2 55
+43|Allen Nesmith|WR|FR|5'11"|185|||
+17|Cam Vaughn|WR|JR|6'2"|185|||
+80|Hunter Carver|TE|SO|6'4"|245|||
+85|Jackson Carver|TE|JR|6'6"|250|3|88|
+88|Luka Gilbert|TE|SO|6'7"|255|4|90|
+86|Cole McConathy II|TE|SO|6'5"|250|3|86|
+84|Jack Nickel|TE|SR|6'4"|250|3|87|
+82|Dylan Reiman|TE|SO|6'6"|245|||
+44|Owen Ruskavich|TE|JR|6'7"|255|||
+72|Demetrius Campbell|OL|FR|6'6"|330|3|86|
+70|Joel Ervin|OL|FR|6'6"|330|4|92|
+77|Juan Minaya|OL|SO|6'6"|335|3|85|
+55|JJ Sparks|OL|FR|6'3"|305|3|86|
+74|Yerovi Valdes Alfonso|OL|SO|6'7"|340|||
+44|Tyson Bacon|DL|FR|6'4"|275|3|86|
+13|Asharri Charles|DL|FR|6'2"|230|4|95|d=1 0 0 0 0 0
+52|Isaac Chukwurah|DL|FR|6'2"|260|4|90|
+92|Samuel Coufal|DL|JR|6'2"|270|||
+88|DeAnthony Lafayette|DL|FR|6'1"|230|4|91|d=2 0 0 0 0 0
+93|Fred Sainteus|DL|FR|6'3"|275|3|89|
+38|Karsten Busch|LB|FR|6'3"|235|3|89|
+34|Jordan Campbell|LB|FR|6'1"|225|4|93|
+32|Justin Edwards|LB|FR|6'1"|205|3|89|
+45|Braylon Lamar|LB|JR|6'0"|215|||
+39|Casey Rizzi|LB|SO|6'0"|225|||
+36|Takai Azziz|DB|JR|6'3"|180|||
+29|Romanas Frederique Jr.|DB|JR|6'0"|185|3|87|d=1 1 0 0 0 0
+21|Camdin Portis|DB|FR|5'11"|175|4|94|d=2 1 0 0 0 0
+43|Tyler Rowe|DB|SR|5'11"|185|||
+41|Leo Sequenzia|DB|JR|5'11"|190|||
+47|Stone Stroud|DB|SO|5'8"|160|||
+19|Jaelen Waters|DB|FR|6'1"|180|4|94|d=1 1 0 0 0 0
+48|Andres Williams|DB|SO|5'10"|175|||d=1 1 0 0 0 0
+@brigham-young
+16|Owen Geilman|QB|FR|6'4"|220|||
+15|John Sanders|QB|SO|6'0"|190|||
+42|Micah Beckstead|RB|FR|5'10"|238|3|80|
+28|Jovesa Damuni|RB|SO|6'0"|195|3|81|
+41|Lucky Finau|RB|JR|5'11"|220|||
+34|Charlie Miska|RB|SO|5'11"|215|||ru=2 9 4.5 0 8
+30|Sione Moa|RB|SO|5'10"|220|||ru=44 152 3.5 3 13;re=6 21 3.5 0 5;d=1 0 0 0 0 0
+38|Logan Payne|RB|FR|5'10"|210|||ru=5 30 6.0 0 11;d=1 1 0 0 0 0
+20|Journee Tonga|RB|FR|5'8"|198|3|81|ru=32 184 5.8 2 38;re=2 25 12.5 0 13
+33|Jared Esplin|WR|FR|6'1"|195|||re=1 15 15.0 0 15;d=1 1 0 0 0 0
+26|Fisher Ingersoll|WR|SR|6'2"|195|3|82|
+84|Kila Keone|WR|FR|6'4"|185|||
+89|Jett Nelson|WR|FR|6'4"|212|3|84|
+22|Trey Roberts|WR|FR|6'1"|195|3|82|
+21|Asher Young|WR|FR|6'3"|205|||
+44|Josh Davis|TE|FR|6'4"|240|||
+87|Matthew Fredrick|TE|FR|6'5"|242|3|86|
+45|Keayen Nead|TE|SR|6'5"|260|||re=1 6 6.0 0 6
+80|Jacob Nye|TE|FR|6'5"|245|3|84|
+2|Roger Saleapaga II|TE|JR|6'4"|235|3|89|re=12 146 12.2 0 63
+24|Ethan Wood|TE|JR|6'5"|250|||
+83|Will Zundel|TE|SO|6'5"|240|||
+66|Brigham Alexander|OL|FR|6'5"|320|||
+54|Jake Alexander|OL|FR|6'6"|270|||
+75|Andrew Gentry|OL|SR|6'8"|310|4|94|
+76|Jeff Lewis|OL|FR|6'6"|295|||
+53|Strantz Mangisi|OL|FR|6'4"|300|||
+73|Caden McKee|OL|FR|6'6"|275|3|81|
+74|Trevin Ostler|OL|SR|6'4"|320|3|84|
+57|Talitu'i Pututau|OL|FR|6'5"|270|3|85|
+62|Jr Sia|OL|SO|6'5"|330|3|86|
+78|Ethan Thomason|OL|FR|6'8"|315|3|89|
+59|Siosefa Brown|DE|FR|6'4"|240|3|85|
+10|Orion Maile-Kaufusi|DE|SO|6'3"|242|3|83|d=1 0 0 0 0 0
+42|Adney Reid|DE|FR|6'5"|238|3|86|
+52|Vincent Tautua|DE|FR|6'3"|250|3|85|d=2 0 0 0 0 0
+98|Devoux Tuataga|DE|FR|6'6"|265|3|87|
+41|Nehemiah Kolone|DT|FR|6'4"|265|3|86|
+93|Kelepi Latu-Finau|DT|FR|6'5"|290|3|85|
+50|Maverick McManus|DT|FR|6'5"|272|||
+57|Keanu Tanuvasa|DT|SR|6'4"|300|3|87|d=25 15 0.5 6 0 0
+43|Owen Borg|LB|FR|6'2"|225|3|84|
+16|Isaiah Glasker|LB|SR|6'5"|240|3|82|d=36 16 1 5 0 0
+33|Maika Kaufusi|LB|JR|6'3"|235|3|86|d=5 5 0 0 0 0
+55|Blake Lowe|LB|FR|6'3"|225|3|85|d=1 0 0 0 0 0
+51|Gage Tanner|LB|FR|6'1"|225|3|80|d=2 1 0 0 0 0
+34|Daniel Taumoepeau|LB|JR|6'0"|225|3|80|d=1 0 0 0 0 0
+23|Pierson Watson|LB|FR|6'3"|230|3|83|d=3 2 0 0 0 0
+29|Justice Brathwaite|CB|FR|6'1"|175|3|85|
+0|Evan Johnson|CB|SR|6'0"|185|3|81|d=18 11 0 3 1 0
+39|Seth Shigg|CB|FR|5'10"|182|3|85|
+37|Joseph Douglas|S|SO|6'2"|210|||d=3 3 0 0 0 0
+36|TJ Johnson|S|FR|6'3"|175|3|88|
+35|Matthew Mason|S|FR|6'3"|195|3|87|
+25|Lance Reynolds|S|FR|6'2"|190|3|80|
+@indiana
+12|Jacob Bell|QB|SO|6'2"|215|3|85|
+14|Maverick Geske|QB|SO|6'0"|197|2|78|
+22|Jayreon Campbell|RB|FR|5'8"|205|3|86|ru=8 50 6.3 0 23
+20|Sean Cuono|RB|SO|5'10"|193|3|87|ru=13 46 3.5 0 9
+82|Myles Kendrick|WR|SO|6'0"|195|3|86|
+9|Lavar Keys|WR|FR|5'9"|175|3|87|
+86|Bruno Massel IV|WR|SO|5'11"|192|||
+3|Kortez Rupert|WR|FR|5'11"|169|3|86|
+81|Jaidon Van Pelt|WR|FR|5'11"|178|||
+18|Parker Elmore|TE|FR|6'4"|242|3|89|d=1 0 0 0 0 0
+87|PJ MacFarlane|TE|FR|6'5"|238|3|87|
+84|Blake Thiry|TE|SO|6'4"|242|3|88|
+56|Joe Brunner|OL|SR|6'7"|320|4|94|
+73|Luke Graham|OL|FR|6'4"|315|||
+78|Prescott Horvath|OL|FR|6'8"|310|||
+64|Chance Johnson|OL|SO|6'5"|301|2|78|
+74|Bray Lynch|OL|SR|6'5"|307|3|87|
+60|CJ Scifres|OL|FR|6'5"|315|3|83|
+99|Tyrone Burrus Jr.|DL|SO|6'4"|255|3|89|
+40|Quentin Clark|DL|JR|6'1"|230|3|88|
+94|Kyler Garcia|DL|SO|6'4"|298|3|86|
+50|Jhrevious Hall|DL|SO|6'2"|300|3|87|
+92|Gabe Hill|DL|FR|6'1"|289|3|88|
+42|Kevontay Hugan|DL|FR|6'1"|240|4|93|
+93|Ronelle Johnson|DL|FR|6'3"|265|3|88|
+55|Rodney White|DL|FR|6'1"|290|3|85|
+52|Clayton Allen|LB|SR|6'2"|210|||
+44|Amari Kamara|LB|SO|5'11"|210|3|86|
+38|Kaden McConnell|LB|JR|6'2"|226|||
+30|PJ Nelson|LB|SO|6'1"|222|3|86|
+23|Henry Ohlinger|LB|FR|6'1"|226|3|88|d=1 1 0 0 0 0
+24|Ja'Dyn Williams|LB|FR|6'1"|216|4|91|
+36|Clay Conner|DB|SR|6'4"|205|||
+4|A.J. Harris|DB|SR|6'1"|190|5|98|d=24 12 0 2 0 0
+27|Kasmir Hicks|DB|FR|5'11"|179|4|90|
+37|Heath Kizer|DB|JR|6'1"|205|||
+33|Garrett Reese|DB|SO|6'2"|203|3|85|
+19|Zacharey Smith|DB|SO|5'11"|177|3|86|
+26|Iosua Stephens|DB|SO|6'2"|190|||
+9|Seaonta Stewart Jr.|DB|SO|6'1"|203|3|87|
+25|D'Montae Tims|DB|FR|6'0"|200|3|88|
+90|Josh Placzek|PK|JR|5'11"|195|||
+43|Bryce Taylor|PK|SO|5'10"|192|2|79|
+93|Quinn Warren|PK|JR|6'6"|214|||
+55|Drew Clausen|LS|SR|6'6"|246|||d=1 0 0 0 0 0
+47|Jackson Tolle|LS|FR|6'0"|220|||
+@texas-tech
+12|Stephen Cannon|QB|FR|6'2"|205|3|88|
+10|Lloyd Jones III|QB|SO|6'4"|215|3|89|
+16|Holden Phillips|QB|SO|6'1"|205|||
+35|Michael Henderson III|RB|SO|5'9"|185|3|86|
+28|Ashton Rowden|RB|FR|5'11"|205|3|87|ru=14 52 3.7 0 9;re=1 4 4.0 0 4
+33|Loic Tshibangu|RB|SR|6'0"|210|||ru=2 4 2.0 0 3
+32|Sawyer Wilkerson|RB|SO|6'0"|215|||
+19|Michael Dever|WR|SO|6'1"|195|3|88|
+21|Tristian Gentry|WR|SO|6'0"|180|4|90|
+6|Jalen Jones|WR|SR|5'8"|180|||re=4 26 6.5 0 11
+88|Quintaelyn Joyner|WR|SO|6'0"|205|||
+9|Donte Lee Jr.|WR|SR|6'3"|190|||re=4 15 3.8 0 8
+80|Kai Powell|WR|SR|5'11"|185|||
+83|Jack Esparza|TE|SR|6'4"|245|||
+68|Ren Brown|OL|SO|6'4"|300|3|86|
+76|Jacob Crow|OL|FR|6'9"|310|3|87|
+78|Ellis Davis|OL|JR|6'7"|305|4|92|
+71|Bryce Gilmore|OL|FR|6'4"|285|4|93|
+73|Danilo Guberinich|OL|SO|6'5"|295|3|87|
+53|Holton Hendrix|OL|JR|6'4"|310|3|87|
+66|Jackson Hildebrand|OL|JR|6'2"|295|||
+75|Garin Maley|OL|SO|6'5"|295|3|87|
+56|Jerald Mays|OL|FR|6'4"|315|3|87|
+90|Ayden Johnson|DL|FR|6'1"|340|3|88|
+91|Krush Johnson|DL|FR|6'2"|300|3|87|d=1 1 0 0 0 0
+93|Dylan Singleton|DL|SO|6'5"|300|3|86|
+96|Keyshawn Williams|DL|JR|6'3"|315|3|83|d=4 3 0 0 0 0
+34|Kaegan Ash|LB|FR|6'0"|210|4|92|
+95|Christian Bruce|LB|FR|6'3"|270|||
+56|Amarie Fleming|LB|JR|6'2"|230|||
+35|Adam Hill|LB|JR|6'1"|230|3|84|d=1 1 0 0 0 0
+43|Chris Lemons|LB|SR|6'2"|215|||
+36|Demarcus Marks|LB|FR|6'3"|215|3|86|
+31|Cord Nolan|LB|FR|6'0"|220|3|89|d=2 1 0 0 0 0
+86|Sean Robinson|LB|SO|6'5"|225|3|88|
+29|Luke Hamilton|CB|FR|5'11"|185|3|85|
+17|Noah Lewis|CB|FR|5'10"|180|3|85|
+19|Cam Wyatt|CB|FR|5'10"|165|||
+26|Aaron Bradshaw|S|FR|6'3"|190|3|87|
+21|Miquel Dingle Jr.|S|SR|6'2"|220|3|88|
+30|Jamarn Grant II|S|JR|6'2"|205|||
+0|Mikal Harrison-Pilot|S|JR|6'0"|205|4|94|d=2 1 0 0 0 0
+28|Braylan McDonald|S|SO|6'0"|190|3|85|
+@iowa
+4|Tradon Bessinger|QB|FR|6'5"|213|4|92|
+16|Ryan Fitzgerald|QB|SO|6'2"|221|3|86|
+15|O'Lontae Dean|RB|SO|6'0"|212|3|87|ru=11 43 3.9 0 10
+23|Brevin Doll|RB|JR|6'0"|213|3|89|ru=1 -3 -3.0 0 -3;d=1 0 0 0 0 0
+5|Nathan McNeil|RB|SO|5'11"|202|3|86|ru=22 131 6.0 2 25;re=5 40 8.0 0 19
+28|Kamari Moulton|RB|SR|5'9"|211|3|86|ru=86 541 6.3 4 56;re=9 31 3.4 0 9
+88|Lance Beeghley|WR|JR|6'2"|197|3|83|
+17|Alex Eichmann|WR|SR|6'2"|210|||
+83|Jackson Naeve|WR|JR|6'0"|195|||
+89|Isaiah Oliver|WR|FR|5'11"|199|||
+84|Apollo Payne|WR|SO|6'3"|214|||
+11|Brody Schaffer|WR|FR|6'1"|195|3|89|
+12|Diondre Smith|WR|FR|5'10"|160|3|86|
+6|Xavier Stinson|WR|FR|6'2"|202|3|87|
+18|Luke Brewer|TE|FR|6'4"|239|3|89|
+80|Michael Burt|TE|JR|6'5"|252|3|89|
+86|Eli Johnson|TE|SO|6'5"|250|3|89|
+48|Zach Ortwerth|TE|SR|6'4"|247|3|88|re=6 51 8.5 0 15;d=1 1 0 0 0 0
+82|Dylan Stecker|TE|SO|6'4"|233|3|86|
+19|Mason Woods|TE|SO|6'2"|230|3|88|re=2 22 11.0 0 17
+75|Cannon Leonard|OL|SR|6'8"|309|3|86|
+72|Owen Linder|OL|FR|6'6"|294|3|88|
+77|George Nahas|OL|SR|6'3"|295|2|77|
+79|Carson Nielsen|OL|FR|6'7"|311|4|91|
+70|Hudson Parliament|OL|FR|6'4"|313|3|89|
+73|Colin Whitters|OL|FR|6'3"|329|3|89|
+65|Trent Wilson|OL|SO|6'3"|290|3|85|
+56|Maddux Borcherding-Johnson|DL|SR|6'3"|299|3|86|
+42|David Fason|DL|FR|6'0"|268|||d=2 2 0 0 0 0
+99|Brad Fitzgibbon|DL|SO|6'3"|288|3|88|
+95|Lance Ingold|DL|JR|6'5"|251|3|84|
+45|Jack Janda|DL|FR|6'5"|272|3|87|d=2 2 0 0 0 0
+32|Sawyer Jezierski|DL|FR|6'3"|285|3|87|
+50|Will Lockhart|DL|SO|6'3"|250|||
+88|Emmanuel Olagbaju|DL|SR|6'2"|314|||d=1 0 0 0 0 0
+92|Brice Stevenson|DL|SR|6'0"|287|||d=8 3 0 0 0 1
+84|Joseph Anderson|DE|JR|6'6"|241|4|90|d=8 4 4 0 0 0
+40|Chima Chineke|DE|JR|6'4"|262|4|90|d=3 1 1 0 0 0
+37|Brayton Alford|LB|FR|6'0"|211|||
+15|Carson Cooney|LB|SO|6'3"|222|3|88|d=2 1 0 0 0 0
+10|Burke Gautcher|LB|SO|6'3"|231|4|92|d=4 2 0 0 0 0
+47|Jack Laughlin|LB|SR|6'1"|224|||d=1 0 0 0 0 0
+4|Julian Manson|LB|FR|6'3"|225|4|90|d=7 3 1 0 0 0
+9|Kasen Thomas|LB|FR|6'2"|230|4|90|
+12|Billy Weivoda|LB|FR|6'2"|226|3|88|d=1 1 0 0 0 0
+2|Tyler Brown|DB|JR|5'10"|201|2|79|d=10 5 0 0 0 1
+29|Noah Daniel|DB|FR|6'0"|197|||
+19|Kyler Gerardy|DB|JR|6'0"|199|2|74|
+0|Cody Haddad|DB|SO|5'11"|186|3|88|d=1 1 0 0 0 0
+16|Ronnie Hill|DB|FR|5'11"|192|3|88|
+30|Eli Kampman|DB|FR|6'2"|197|||
+34|Drew MacPherson|DB|SO|6'1"|204|3|86|
+14|Alex Mota|DB|SR|6'0"|195|3|87|d=2 2 0 0 0 0
+26|Eli Robbins|DB|FR|6'0"|193|||d=1 1 0 1 0 0
+@boise-state
+10|Cash Herrera|QB|FR|6'2"|202|3|88|pa=1 1 39 0 0 427.6
+16|Jackson Taylor|QB|FR|6'1"|196|3|87|
+23|Keilan Chavies|RB|FR|5'9"|183|3|88|
+15|Zeke Martinez|RB|FR|6'0"|215|3|80|
+30|Mariyon Sloan|RB|FR|5'10"|190|3|85|ru=1 36 36.0 0 36
+27|Harry Stewart III|RB|SO|5'10"|220|3|88|ru=27 147 5.4 2 43;d=2 1 0 0 0 0
+80|Romeo Carter|WR|FR|6'3"|190|3|85|re=3 56 18.7 0 23;d=4 3 0 0 0 0
+29|Lincoln Dunn|WR|FR|5'11"|175|||
+81|Kamryn Jones|WR|FR|6'2"|210|3|85|
+89|AJ Logan|WR|FR|5'9"|190|3|86|
+24|AJ Maes|WR|JR|6'3"|197|||
+|Carson Monagan|WR|FR|5'10"|183|||
+84|Gavin Packer|WR|FR|5'10"|180|3|87|
+47|Kaden Anderson|TE|SO|6'3"|232|3|85|
+48|Ryan Brekke|TE|FR|6'2"|216|3|87|
+45|Troy Grizzle|TE|SO|6'3"|246|2|75|
+49|Beckham Hofland|TE|FR|6'3"|230|3|82|
+86|Austin Terry|TE|SR|6'3"|245|3|87|re=1 4 4.0 0 4
+77|Kole Cronin|OL|FR|6'5"|263|4|90|
+55|Sua Faleagafua|OL|FR|6'5"|259|3|84|
+71|Ashton Kershner|OL|JR|6'4"|327|3|80|
+63|Connor Lagrow|OL|FR|6'6"|293|3|86|
+73|Parker Perkins|OL|SO|6'2"|300|||
+64|Carson Rasmussen|OL|JR|6'5"|300|3|86|
+65|Hakeim Smalls|OL|FR|6'3"|286|3|85|
+72|Daniil Starykh|OL|FR|6'3"|296|3|84|
+66|Jacob Tracy|OL|FR|6'6"|300|3|86|
+98|Bethel Imasuen|DL|FR|6'4"|290|3|86|
+54|Adonte Medley|DL|SO|6'1"|300|3|82|
+90|Andrew Rheubottom Jr.|DL|SR|6'0"|277|3|80|
+56|Rowan Rupp|DL|FR|6'0"|252|3|85|
+94|Paz St. John|DL|FR|6'2"|268|3|86|
+30|Adam Auston|LB|FR|6'1"|228|3|88|
+45|Markell Bowens|LB|FR|6'5"|240|3|83|
+18|Sam Brooks|LB|SR|6'1"|200|3|82|
+41|Rocky Dunn|LB|FR|6'1"|218|3|85|
+57|Gustaf Henriks Ras|LB|FR|6'4"|228|3|87|
+13|Sterling Lane II|LB|SR|6'3"|238|4|90|
+42|Zyhaire Lewis|LB|JR|6'0"|215|3|82|
+53|Ty Tanner|LB|SO|6'1"|225|||d=1 1 0 0 0 0
+40|De'Shawn Toilolo|LB|SO|6'2"|242|3|85|d=4 2 0 0 0 0
+46|Corey Webb Jr.|LB|FR|6'5"|218|3|87|
+50|Jaden Williams|LB|FR|6'3"|245|3|88|
+33|Josiah Alanis|DB|FR|6'1"|186|3|87|d=7 3 0 0 0 0
+36|Jacob Arbuckle II|DB|FR|5'10"|165|3|86|
+32|Taebron Bennie-Powell|DB|SO|6'1"|177|3|88|
+34|Dom Calhoun|DB|FR|5'11"|185|3|87|
+14|Demetrius Freeney Jr.|DB|SR|6'0"|187|3|87|d=1 1 0 0 0 0
+23|Davin Hill|DB|FR|5'10"|179|3|86|d=2 1 0 0 0 0
+16|Franklyn Johnson Jr.|DB|JR|5'10"|172|3|86|
+31|Cole Miller|DB|JR|6'0"|186|2|75|d=1 0 0 0 0 0
+39|Timothy Mitchell|DB|SO|5'10"|182|||
