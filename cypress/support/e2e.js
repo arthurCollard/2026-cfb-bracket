@@ -23,7 +23,12 @@ Cypress.Commands.add('dragTo', { prevSubject: 'element' }, (subject, target) => 
 });
 
 /** Show a player's hover card the way keyboard focus does, without scrolling the page. */
+// The app hides the card on any scroll, so wait for scrolling to settle and retry until it stays open.
 Cypress.Commands.add('showTip', { prevSubject: 'element' }, (subject) => {
-  subject[0].dispatchEvent(new FocusEvent('focusin', { bubbles: true }));
+  cy.wait(250);
+  cy.wrap(subject).should(($el) => {
+    if (Cypress.$('#tip').is(':hidden')) $el[0].dispatchEvent(new FocusEvent('focusin', { bubbles: true }));
+    expect(Cypress.$('#tip').is(':visible'), 'hover card is open').to.equal(true);
+  });
   return cy.wrap(subject);
 });
