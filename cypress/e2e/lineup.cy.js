@@ -38,7 +38,7 @@ describe('Lineup', () => {
   });
 
   it('shows a hover card with the OVR breakdown and 2026 stats', () => {
-    cy.card('QB').focus();
+    cy.card('QB').showTip();
     cy.get('#tip').should('be.visible').within(() => {
       cy.contains('h4', 'Gunner Stockton');
       cy.contains('.ovrline', 'OVR');

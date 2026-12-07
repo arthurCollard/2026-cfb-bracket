@@ -22,7 +22,7 @@ describe('Editing and roster', () => {
     cy.get('#tMsg').should('have.text', 'Saved Test Player');
     cy.card('QB').should('have.attr', 'aria-label', 'Quarterback: Test Player');
     cy.card('QB').find('.rt b').should('have.text', '62');
-    cy.card('QB').focus();
+    cy.card('QB').showTip();
     cy.get('#tip').should('contain.text', 'set by you');
   });
 
